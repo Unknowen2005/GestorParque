@@ -1,0 +1,11 @@
+@model List<Veiculo>
+@{ ViewData["Title"] = "Veículos"; }
+<h1>Veículos</h1>
+<a class="botao" asp-action="Registar">Registar veículo</a>
+<table>
+    <tr><th>Matrícula</th><th>Tipo</th><th>Marca</th><th>Modelo</th><th>Cor</th></tr>
+    @foreach (var v in Model)
+    {
+        <tr><td>@v.Matricula</td><td>@(v is Carro ? "Carro" : "Motociclo")</td><td>@v.Marca</td><td>@v.Modelo</td><td>@v.Cor</td></tr>
+    }
+</table>

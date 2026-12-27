@@ -1,0 +1,12 @@
+@{ ViewData["Title"] = "Saída"; }
+<h1>Registar saída</h1>
+<form asp-action="SaidaPorBilhete" method="post" class="cartao">
+    <label for="codigo">Código do bilhete</label>
+    <input id="codigo" name="codigo" required />
+    <button type="submit">Continuar</button>
+</form>
+<form asp-action="Confirmar" method="post" class="cartao">
+    <label for="matricula">Bilhete perdido: matrícula</label>
+    <input id="matricula" name="matricula" required />
+    <button type="submit">Procurar</button>
+</form>

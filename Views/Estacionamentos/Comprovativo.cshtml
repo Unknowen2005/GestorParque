@@ -1,0 +1,11 @@
+@model Estacionamento
+@{ ViewData["Title"] = "Comprovativo"; }
+<div class="cartao">
+    <h1>Comprovativo de pagamento</h1>
+    <p>Bilhete: @Model.Bilhete.Codigo</p>
+    <p>Matrícula: @Model.Veiculo.Matricula</p>
+    <p>Entrada: @Model.DataHoraEntrada.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Saída: @Model.DataHoraSaida?.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Valor pago: @Model.Pagamento!.Valor.ToString("N2") Kz</p>
+</div>
+<button type="button" onclick="window.print()">Imprimir</button>

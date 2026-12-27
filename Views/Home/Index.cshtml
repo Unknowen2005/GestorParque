@@ -1,0 +1,18 @@
+@model ParqueEstacionamento
+@{ ViewData["Title"] = "Painel"; }
+<h1>Painel principal</h1>
+<p>Lugares livres: <strong>@Model.ConsultarDisponibilidade()</strong></p>
+<table>
+    <tr><th>Piso</th><th>Normais</th><th>Deficientes</th><th>Motociclos</th><th>Capacidade</th></tr>
+    @foreach (var piso in Model.Pisos)
+    {
+        var livres = piso.ConsultarLugaresDisponiveis();
+        <tr>
+            <td>@piso.Numero</td>
+            <td>@livres.Count(l => l is LugarNormal)</td>
+            <td>@livres.Count(l => l is LugarDeficiente)</td>
+            <td>@livres.Count(l => l is LugarMota)</td>
+            <td>@piso.Capacidade</td>
+        </tr>
+    }
+</table>

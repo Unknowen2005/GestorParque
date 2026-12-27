@@ -1,0 +1,10 @@
+@model Estacionamento
+@{ ViewData["Title"] = "Pagamento"; }
+<h1>Pagamento</h1>
+<form asp-action="ConfirmarPagamento" method="post" class="cartao">
+    <p>@Model.Veiculo.Matricula, lugar @Model.Lugar.Codigo</p>
+    <p>Duração: @((int)Model.CalcularDuracao().TotalHours) h @Model.CalcularDuracao().Minutes min @Model.CalcularDuracao().Seconds s</p>
+    <p>Valor a pagar: <strong>@Model.ValorDevido.ToString("N2") Kz</strong></p>
+    <input type="hidden" name="matricula" value="@Model.Veiculo.Matricula" />
+    <button type="submit">Recebi o valor integral em dinheiro</button>
+</form>

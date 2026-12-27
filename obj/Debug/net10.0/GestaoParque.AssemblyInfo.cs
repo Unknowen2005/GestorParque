@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestaoParque")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4af6e016a90a2837e8ae5f1a6d976e8b3b93f51a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestaoParque")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestaoParque")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

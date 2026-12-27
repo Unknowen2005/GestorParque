@@ -1,0 +1,10 @@
+@model Estacionamento
+@{ ViewData["Title"] = "Bilhete"; }
+<div class="cartao">
+    <h1>Bilhete @Model.Bilhete.Codigo</h1>
+    <p>Matrícula: @Model.Veiculo.Matricula</p>
+    <p>Lugar: @Model.Lugar.Codigo</p>
+    <p>Entrada: @Model.DataHoraEntrada.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Tarifa por hora: @Model.TarifaHoraAplicada.ToString("N2") Kz</p>
+</div>
+<button type="button" onclick="window.print()">Imprimir</button>

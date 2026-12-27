@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Parque de Estacionamento</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <nav>
+        <a asp-controller="Home" asp-action="Index">Painel</a>
+        <a asp-controller="Estacionamentos" asp-action="Entrada">Entrada</a>
+        <a asp-controller="Estacionamentos" asp-action="Saida">Saída</a>
+        <a asp-controller="Veiculos" asp-action="Index">Veículos</a>
+    </nav>
+    <main>
+        @if (TempData["Mensagem"] is string mensagem) { <p class="ok">@mensagem</p> }
+        @if (TempData["Erro"] is string erro) { <p class="erro">@erro</p> }
+        @RenderBody()
+    </main>
+</body>
+</html>

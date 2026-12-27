@@ -132,3 +132,8 @@ C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\Ge
 C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\GestaoParque.pdb
 C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\GestaoParque.genruntimeconfig.cache
 C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\ref\GestaoParque.dll
+C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\bin\Debug\net10.0\GestaoParque.staticwebassets.runtime.json
+C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\GestaoParque.RazorAssemblyInfo.cache
+C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\GestaoParque.RazorAssemblyInfo.cs
+C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\GestaoParque.sourcelink.json
+C:\Users\INOCÊNCIO W_ KAYOVE\Documents\Benevolente\PROJECTOS\MAIASSY PROJ\V2\GestaoParque\obj\Debug\net10.0\compressed\rnj5pe0c6v-{0}-xx6upotx49-xx6upotx49.gz

@@ -1,0 +1,18 @@
+@model VeiculoViewModel
+@{ ViewData["Title"] = "Registar veículo"; }
+<h1>Registar veículo</h1>
+<form asp-action="Registar" method="post" class="cartao">
+    <input type="hidden" asp-for="VoltarParaEntrada" />
+    <label asp-for="Tipo">Tipo</label>
+    <select asp-for="Tipo"><option>Carro</option><option>Motociclo</option></select>
+    <label asp-for="Matricula">Matrícula</label>
+    <input asp-for="Matricula" /> <span asp-validation-for="Matricula"></span>
+    <label asp-for="Marca">Marca</label>
+    <input asp-for="Marca" /> <span asp-validation-for="Marca"></span>
+    <label asp-for="Modelo">Modelo</label>
+    <input asp-for="Modelo" /> <span asp-validation-for="Modelo"></span>
+    <label asp-for="Cor">Cor</label>
+    <input asp-for="Cor" /> <span asp-validation-for="Cor"></span>
+    <label><input asp-for="TemAutorizacaoEspecial" /> Autorização para lugar de deficiente (só carros)</label>
+    <button type="submit">Registar</button>
+</form>

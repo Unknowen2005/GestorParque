@@ -101,6 +101,15 @@ public class ParqueDbContext : DbContext
             new { Id = 2, Numero = 2, Capacidade = 20 },
             new { Id = 3, Numero = 3, Capacidade = 20 });
 
+        // Lugares de exemplo
+        model.Entity<LugarNormal>().HasData(
+            new { Id = 1, Codigo = "P1-N001", Estado = EstadoLugar.Livre, Activo = true, PisoId = 1 },
+            new { Id = 2, Codigo = "P1-N002", Estado = EstadoLugar.Livre, Activo = true, PisoId = 1 });
+        model.Entity<LugarDeficiente>().HasData(
+            new { Id = 3, Codigo = "P1-D001", Estado = EstadoLugar.Livre, Activo = true, PisoId = 1 });
+        model.Entity<LugarMota>().HasData(
+            new { Id = 4, Codigo = "P1-M001", Estado = EstadoLugar.Livre, Activo = true, PisoId = 1 });
+
         model.Entity<Tarifario>().HasData(new
         {
             Id = 1, TarifaCarroHora = 500m, TarifaMotocicloHora = 250m,

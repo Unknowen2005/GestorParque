@@ -1,0 +1,9 @@
+@model Estacionamento
+@{ ViewData["Title"] = "Confirmar veículo"; }
+<h1>Confirmar dados do veículo</h1>
+<form asp-action="SaidaPorMatricula" method="post" class="cartao">
+    <p>@Model.Veiculo.Matricula: @Model.Veiculo.Marca @Model.Veiculo.Modelo, @Model.Veiculo.Cor</p>
+    <input type="hidden" name="matricula" value="@Model.Veiculo.Matricula" />
+    <label><input type="checkbox" name="dadosConfirmados" value="true" required /> Confirmei os dados do veículo</label>
+    <button type="submit">Continuar</button>
+</form>

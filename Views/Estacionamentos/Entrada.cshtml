@@ -1,0 +1,8 @@
+@model string?
+@{ ViewData["Title"] = "Entrada"; }
+<h1>Registar entrada</h1>
+<form asp-action="Entrada" method="post" class="cartao">
+    <label for="matricula">Matrícula</label>
+    <input id="matricula" name="matricula" value="@Model" required />
+    <button type="submit">Registar entrada</button>
+</form>
